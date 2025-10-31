@@ -9,10 +9,10 @@ We model surface wind gusts at sub-kilometer resolution using a hybrid of Gaussi
 Sampling 51 of these realizations of the posterior distribution (conditioned on observed wind from stations), with 7.2 millions points each at 250 meters resolution, takes roughly 7 seconds on a single NVIDIA A-100 GPU. Thanks to RFF and pathwise conditioning, this can be theoretically scaled to any number of points, or even done in a loop over patches of the size that fits in memory.
 
 <p align="center">
-  <img src="./case_studies/mathis_20230221/realizations.png" alt="realizations" width="65%"/>
+  <img src="./case_studies/mathis_20230221/realizations.png" alt="realizations" width="90%"/>
 </p>
 
 ## Posterior mean example
 <p align="center">
-  <img src="./case_studies/mathis_20230221/anim_mean.gif" alt="mean" width="65%"/>
+  <img src="./case_studies/mathis_20230221/anim_mean.gif" alt="mean" width="90%"/>
 </p>
